@@ -1,8 +1,8 @@
-# YCS Tech GEO Wiki
+# YCS Tech《GEO入门指南》
 
-面向企业的生成式引擎优化（GEO）公开知识库，共 10 个部分、50 篇正文。内容覆盖 GEO 基础概念、AI 搜索、内容与信源、网站技术基础、工作流程、效果评估、案例、工具及风险边界。
+面向企业的生成式引擎优化（GEO）入门指南，共 10 个部分、50 篇正文。
 
-**在线阅读：[YCS Tech GEO 指南](https://ycstech.cn/guide/)** · **[更新日志](CHANGELOG.md)**
+**在线阅读：[YCS Tech《GEO入门指南》](https://ycstech.cn/guide/)** · **[更新日志](CHANGELOG.md)**
 
 本仓库强调事实核查、证据边界和可验证的实践。平台能力应按具体产品、入口、版本和条件理解；公开资料被改进，不等于平台必然抓取、引用或展示。
 
@@ -91,9 +91,32 @@
 ## 当前版本与纠错
 
 - 当前正文的内容修订日期为 **2026-11-29**，具体变化见[更新日志](CHANGELOG.md)。
-- 如发现事实错误、失效链接或证据不足，请通过 [GitHub Issues](https://github.com/ycstech-cn/geo-wiki/issues) 提交对应页面、问题说明和可核查来源。
+- 如发现事实错误、失效链接或证据不足，请通过 [GitHub Issues](https://github.com/ycstech-cn/geo-guide/issues) 提交对应页面、问题说明和可核查来源。
+
+## 许可与使用
+
+除文中引用或链接的第三方材料外，本仓库原创文档采用 [Creative Commons Attribution 4.0 International（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/) 许可，完整条款见 [LICENSE](LICENSE)。
+
+### 标准署名格式
+
+```text
+来源：YCS Tech（https://ycstech.cn/guide/）
+许可：CC BY 4.0
+```
+
+### 商标不在授权范围
+
+```text
+YCS Tech 名称与标识不在本许可范围内。
+```
+
+### 免责
+
+```text
+内容仅供参考，不构成任何商业承诺或保证。
+```
 
 ## 相关入口
 
 - [YCS Tech 官网](https://ycstech.cn/)
-- [YCS Tech GEO 指南在线版](https://ycstech.cn/guide/)
+- [YCS Tech《GEO入门指南》在线版](https://ycstech.cn/guide/)

@@ -79,7 +79,9 @@ YCS Tech 名称与标识不在本许可范围内。
 
 ## 维护团队与联系
 
-本指南由 [YCS Tech](https://ycstech.cn/)（上海赢钞帅科技有限公司）维护。我们为工业制造企业提供 [GEO 服务](https://ycstech.cn/services/)，尤其关注非标定制。
+[YCS Tech](https://ycstech.cn/)（上海赢钞帅科技有限公司）是一家专注于工业制造领域的 [GEO（生成式引擎优化）专业服务商](https://ycstech.cn/services/)。我们在这里分享研究成果与实践经验，并将相关工具开源。
+
+本指南由 YCS Tech 维护。
 
 - 内容纠错、补充来源：[开 Issue](https://github.com/ycstech-cn/geo-guide/issues)
 - 业务咨询：[联系 YCS Tech](https://ycstech.cn/contact-us/)

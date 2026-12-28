@@ -77,7 +77,9 @@ YCS Tech 名称与标识不在本许可范围内。
 - 文中第三方链接的内容与可用性由该第三方负责，不在本仓库控制范围内。
 - 依据本文内容作出的判断和决定，由使用者自行承担相应后果。
 
-## 联系
+## 维护团队与联系
+
+本指南由 [YCS Tech](https://ycstech.cn/)（上海赢钞帅科技有限公司）维护。我们为工业制造企业提供 [GEO 服务](https://ycstech.cn/services/)，尤其关注非标定制。
 
 - 内容纠错、补充来源：[开 Issue](https://github.com/ycstech-cn/geo-guide/issues)
 - 业务咨询：[联系 YCS Tech](https://ycstech.cn/contact-us/)
